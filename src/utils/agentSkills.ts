@@ -1,9 +1,9 @@
 export const PLUGIN_NAME = "paripskills";
 
 export const AGENT_SKILLS = {
-  voice: { title: "Voice", icon: "mdi:text-box-outline" },
   plan: { title: "Plan", icon: "mdi:file-tree-outline" },
   coding: { title: "Coding", icon: "mdi:code-tags" },
+  voice: { title: "Voice", icon: "mdi:text-box-outline" },
 } as const;
 
 export type SkillId = keyof typeof AGENT_SKILLS;
