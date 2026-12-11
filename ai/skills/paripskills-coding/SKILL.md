@@ -28,6 +28,10 @@ const toolHandlers = {
 const result = toolHandlers[TOOLS.TOOL_A].fn();
 ```
 
+## Subagents
+
+- Use subagents when parallel investigation, implementation, or review can speed up the work. Give each subagent a clear scope, keep edits from overlapping, and verify the combined result.
+
 ## React and UI
 
 - Keep independent state separate, derive values during render, and use functional updates when previous state is needed. Use context for widely shared state instead of prop drilling.
